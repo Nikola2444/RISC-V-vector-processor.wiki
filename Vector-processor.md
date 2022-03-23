@@ -13,6 +13,7 @@ Usually inside vector processors there are two major parts:
     
 * Vector core - used for processing vector instructions which are passed by the scalar core.
 
+
 In the next image interconnection between scalar and vector core is depicted:
 ![alt=octocat](https://github.com/Nikola2444/RISC-V-vector-processor-for-the-acceleration-of-Machine-learning-algorithms/blob/main/images/Vector_scalar_core.drawio.png)
 
